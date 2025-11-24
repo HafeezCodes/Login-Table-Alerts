@@ -1,0 +1,17 @@
+# Node dependencies
+node_modules/
+
+# Playwright outputs
+playwright-report/
+test-results/
+trace-*.zip
+reviewer/
+
+# Environment variables
+.env
+
+# Cucumber/old reports
+cucumber-report.html
+
+# Logs
+*.log
