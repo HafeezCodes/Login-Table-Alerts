@@ -6,6 +6,8 @@ playwright-report/
 test-results/
 trace-*.zip
 reviewer/
+allure-results
+allure-report
 
 # Environment variables
 .env
@@ -15,3 +17,5 @@ cucumber-report.html
 
 # Logs
 *.log
+
+

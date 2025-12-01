@@ -22,5 +22,8 @@ module.exports = defineConfig({
     screenshot: 'only-on-failure',
     video: 'off'
   },
-  reporter: [['html', { outputFolder: 'playwright-report' }]],
+  reporter: [
+    ['html', { outputFolder: 'playwright-report' }],
+    ['allure-playwright']
+  ]
 });
